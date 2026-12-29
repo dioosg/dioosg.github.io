@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script data-lebar>/* layar lebar: di atas 1440 seluruh halaman diperbesar proporsional dari layout 1440, poros tetap di tengah. Ukuran yang dibaca skrip tetap dalam satuan 1440 */
+(function(){try{if(window.self!==window.top)return}catch(e){return}var W=window,D=document,d=D.documentElement,B=1440,Z=1,O=Object,gd=function(o,n){for(;o;o=O.getPrototypeOf(o)){var x=O.getOwnPropertyDescriptor(o,n);if(x)return x}},bagi=function(o,ns,cek){ns.forEach(function(n){var x=gd(o,n);if(!x||!x.get)return;var s={configurable:true,get:function(){var v=x.get.call(this);return Z===1||(cek&&!cek(this))?v:v/Z}};if(x.set)s.set=function(v){x.set.call(this,Z===1||(cek&&!cek(this))?v:v*Z)};O.defineProperty(o,n,s)})},iw=gd(W,'innerWidth'),ih=gd(W,'innerHeight'),rb=Element.prototype.getBoundingClientRect;if(!iw||!ih||!rb)return;var rw=function(){return iw.get.call(W)},rh=function(){return ih.get.call(W)};
+try{bagi(W,['innerWidth','innerHeight','scrollX','scrollY','pageXOffset','pageYOffset']);var dp=gd(W,'devicePixelRatio');if(dp&&dp.get)O.defineProperty(W,'devicePixelRatio',{configurable:true,get:function(){return dp.get.call(W)*Z}});
+bagi(Element.prototype,['clientWidth','clientHeight','scrollWidth','scrollHeight','scrollTop','scrollLeft'],function(e){return e===d});
+bagi(MouseEvent.prototype,['clientX','clientY','pageX','pageY','x','y','offsetX','offsetY'].filter(function(n){return n.indexOf('offset')<0}));if(W.Touch)bagi(Touch.prototype,['clientX','clientY','pageX','pageY']);
+var kotak=function(r){return Z===1?r:new DOMRect(r.x/Z,r.y/Z,r.width/Z,r.height/Z)};Element.prototype.getBoundingClientRect=function(){return kotak(rb.call(this))};if(W.Range&&Range.prototype.getBoundingClientRect){var rr=Range.prototype.getBoundingClientRect;Range.prototype.getBoundingClientRect=function(){return kotak(rr.call(this))}}
+var cr=Element.prototype.getClientRects;Element.prototype.getClientRects=function(){var l=cr.call(this);if(Z===1)return l;return Array.prototype.map.call(l,kotak)};
+['elementFromPoint','elementsFromPoint','caretRangeFromPoint','caretPositionFromPoint'].forEach(function(n){var f=D[n];if(f)D[n]=function(x,y){return f.call(D,x*Z,y*Z)}});
+var VU=/(^|[^\w.#$-])(-?\d*\.?\d+)(svh|dvh|lvh|vh|svw|dvw|lvw|vw|vmin|vmax)(?![\w(-])(?!\s*\/\s*var\(--wz)/g,ubahV=function(v){return Z===1||typeof v!=='string'||v.indexOf('v')<0?v:v.replace(VU,function(a,b,n,u){return b+'calc('+n+u+' / var(--wz,1))'})},WM=new WeakMap(),bungkus=function(st){var p=WM.get(st);if(p)return p;p=new Proxy(st,{get:function(t,k){var v=t[k];if(typeof v!=='function')return v;if(k==='setProperty')return function(a,b,c){return t.setProperty(a,ubahV(b),c)};return v.bind(t)},set:function(t,k,v){t[k]=typeof k==='string'?ubahV(v):v;return true}});WM.set(st,p);return p};[W.HTMLElement,W.SVGElement,W.MathMLElement].forEach(function(C){var x=C&&O.getOwnPropertyDescriptor(C.prototype,'style');if(!x||!x.get)return;O.defineProperty(C.prototype,'style',{configurable:true,enumerable:x.enumerable,get:function(){var st=x.get.call(this);return Z===1?st:bungkus(st)},set:function(v){x.set.call(this,ubahV(v))}})});var an=Element.prototype.animate;if(an)Element.prototype.animate=function(k,o){if(Z!==1&&k){var f=function(o){var r={};for(var i in o)r[i]=Array.isArray(o[i])?o[i].map(ubahV):ubahV(o[i]);return r};k=Array.isArray(k)?k.map(f):f(k)}return an.call(this,k,o)};
+['scrollTo','scroll','scrollBy'].forEach(function(n){var f=W[n];if(!f)return;W[n]=function(a,b){if(Z===1)return f.apply(W,arguments);if(a&&typeof a==='object'){var o={};for(var k in a)o[k]=a[k];if(o.top!=null)o.top*=Z;if(o.left!=null)o.left*=Z;return f.call(W,o)}return f.call(W,a*Z,b*Z)}})}catch(e){}
+function pasang(){var w=rw(),z=w>B?w/B:1;if(z===Z&&(z===1||d.style.zoom))return;Z=z;d.style.zoom=z===1?'':z;var p=D.createElement('div');p.setAttribute('style','position:absolute;top:0;left:0;width:1px;height:100vh;visibility:hidden;pointer-events:none');d.appendChild(p);var f=rb.call(p).height/rh();p.remove();d.style.setProperty('--wz',f>0.5&&f<5?f:1)}pasang();W.addEventListener('resize',pasang,true)})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Titis Adiofianto | Social Media Manager &amp; Meta Ads</title>
+<meta name="description" content="Titis Adiofianto (Dio), social media manager in Tangerang Selatan. 1.29 million followers across six accounts and Rp1.03 billion in tracked ad sales.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Titis Adiofianto | Social Media Manager &amp; Meta Ads">
+<meta property="og:description" content="Titis Adiofianto (Dio), social media manager in Tangerang Selatan. 1.29 million followers across six accounts and Rp1.03 billion in tracked ad sales.">
+<link rel="canonical" href="https://dioosg.github.io/">
+<meta property="og:site_name" content="Titis Adiofianto">
+<meta property="og:url" content="https://dioosg.github.io/">
+<meta property="og:image" content="https://dioosg.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Titis Adiofianto (Dio), social media manager">
+<meta property="og:locale" content="en_US">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@300;400;500&family=Zalando+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.className+=' js'</script>
+<style>
+:root{--ink:#121212;--paper:#fcfcfc;--hair:#ececec;--mid:#737373;--soft:#999;--fire:#ff4500;--panel:#1a1a1a;--gx:48px;--sec:120px;--secs:96px;
+--sans:"Zalando Sans","Helvetica Neue",Arial,sans-serif;--mono:"Geist Mono",ui-monospace,Menlo,monospace;
+--out4:cubic-bezier(.165,.84,.44,1);--out3:cubic-bezier(.215,.61,.355,1);--f-xl:76px;--f-p:36px;--f-pc:48px;--f-q:64px;--f-mv:80px;--f-mn:88px}
+*{box-sizing:border-box}
+html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 14px/1.4 var(--sans);overflow-x:clip}
+h1,h2,h3,h4,p{margin:0}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit;margin:0;border-radius:0}
+button{cursor:pointer;background:none;border:0;padding:0}
+
+/* garis kolom */
+.rule{position:absolute;inset:0 var(--gx);border-right:1px solid #1212120f;background:linear-gradient(90deg,#1212120f 1px,transparent 1px) 0 0/25% 100%;pointer-events:none}
+.rule.on-dark{border-right-color:#ffffff12;background-image:linear-gradient(90deg,#ffffff12 1px,transparent 1px)}
+
+/* teks mono kecil */
+.mono{font:400 12px/1.5 var(--mono);letter-spacing:.24px;text-transform:uppercase;color:#ffffff99}
+.mono.dim,.mono.gray{color:var(--soft)}
+.tag{display:flex;align-items:center;gap:8px;font:500 12px/1.3 var(--sans);text-transform:uppercase}
+.tag.lt{color:#fff}
+.tag i{width:6px;height:6px;background:var(--fire)}
+.tag em{font:400 12px/1.3 var(--mono);font-style:normal;color:var(--soft)}
+.dots3{display:flex;gap:3px}
+.dots3 i{width:5px;height:5px;background:#e2e2e2}
+.dots3 i:last-child{background:var(--fire)}
+
+/* tombol teks */
+.cta{display:inline-flex;align-items:center;gap:10px;font:500 12px/1.3 var(--sans);text-transform:uppercase;color:var(--ink)}
+.cta.lt{color:#fff}
+.roll{display:block;position:relative;overflow:hidden}
+.roll b,.roll span{display:block;font-weight:500;white-space:nowrap;transition:transform .5s var(--out4)}
+.roll span{position:absolute;left:0;top:100%}
+.cta:hover .roll b,.cta:hover .roll span,.cta:focus-visible .roll b,.cta:focus-visible .roll span{transform:translateY(-100%)}
+.arrow{flex:none;width:20px;height:20px;background:var(--fire) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10H14M10.5 6.5L14 10l-3.5 3.5' fill='none' stroke='%23fff' stroke-width='1.3'/%3E%3C/svg%3E") center/20px no-repeat;transition:transform .4s var(--out4)}
+
+/* menu layar penuh */
+.ov{position:fixed;inset:0;z-index:999;display:flex;flex-direction:column;padding:56px var(--gx) 48px;background:var(--ink);color:#fff;overflow:auto;visibility:hidden;opacity:0;transition:opacity .45s var(--out3),visibility 0s .45s}
+.ov.on{visibility:visible;opacity:1;transition:opacity .45s var(--out3),visibility 0s}
+.ov-bar{display:flex;justify-content:space-between;align-items:center}
+.logo{font:600 20px/1 var(--sans);letter-spacing:-1px;color:#fff}
+.ov-x{display:flex;align-items:center;gap:10px;font:500 15px/1.4 var(--sans);text-transform:uppercase;color:#fff}
+.ov-x b{font-size:22px;font-weight:400;line-height:.95}
+.ov-grid{flex:1;display:grid;grid-template-columns:1fr 2fr 1fr;gap:32px;align-items:end;padding-top:64px}
+.ov-me{display:flex;flex-direction:column;gap:16px}
+.ov-me img{width:120px;height:150px;object-fit:cover;filter:grayscale(1)}
+.ov-nm{font:500 18px/1.3 var(--sans)}
+.soc{display:flex;gap:10px;margin-top:10px}
+.soc a{display:flex;align-items:center;justify-content:center;width:28px;height:28px;border:1px solid #fff3;font:400 10px/1 var(--mono);color:#fff;transition:background-color .25s,border-color .25s}
+.soc a:hover{background:var(--fire);border-color:var(--fire)}
+.ov-nav{display:flex;flex-direction:column;margin-bottom:80px}
+.ov-nav a{display:flex;align-items:flex-start;gap:16px;font:500 var(--f-mn)/1 var(--sans);letter-spacing:-3.5px;text-transform:uppercase;color:#fff;transition:color .3s,padding-left .4s}
+.ov-nav a:hover{padding-left:16px;color:var(--fire)}
+.ov-nav small{font:400 12px/1.6 var(--mono);letter-spacing:.24px;color:var(--mid)}
+.ov-work{display:flex;flex-direction:column;gap:16px}
+.ov-card{display:flex;align-items:center;gap:14px;padding:8px;background:var(--panel);color:#fff}
+.ov-card img{width:96px;height:72px;object-fit:cover}
+.ov-card div{display:flex;flex-direction:column;gap:6px}
+.ov-card h2{font:500 18px/1.2 var(--sans)}
+
+/* hero */
+.hero{position:relative;display:flex;flex-direction:column;justify-content:space-between;width:100%;height:calc(100vh / var(--wz,1));min-height:720px;background:var(--ink);color:#fff;overflow:hidden}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(180deg,#0000008c,#000000c7 33%,#00000073 80%,#000000a6)}
+.top{position:relative;z-index:3;display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;padding:56px var(--gx) 0}
+.top .logo{justify-self:start}
+.top-city{justify-self:center;display:flex;align-items:center;gap:10px}
+.top-city b{font:500 15px/1.4 var(--sans);text-transform:uppercase}
+.top-menu{justify-self:end;display:flex;align-items:center;gap:10px;font:500 15px/1.4 var(--sans);text-transform:uppercase;color:#fff}
+.top-menu i{width:10px;height:10px;opacity:.8;background:radial-gradient(circle,#fff 1.2px,transparent 1.4px) 0 0/5px 5px}
+.hero-mid{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:flex-start;padding:0 var(--gx)}
+.hero-say{max-width:330px}
+.hero-say p{margin:0 0 20px;font:500 16px/1.3 var(--sans);letter-spacing:-.16px;text-transform:uppercase;color:#fff}
+.hero-say p span{color:#ffffff99}
+.hero-list{display:flex;flex-direction:column;gap:2px;width:25%}
+.hero-list div{display:flex;gap:10px;font:500 16px/1.3 var(--sans);letter-spacing:-.16px;text-transform:uppercase}
+.hero-list b{font:400 16px/1.3 var(--mono);color:#ffffff99}
+.hero-foot{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:flex-end;padding:0 var(--gx) 40px}
+.wordmark{margin:0 0 -.12em -.04em;font:500 calc(13.4vw / var(--wz,1))/.9 var(--sans);letter-spacing:-.05em;color:#fff}
+.rating{display:flex;align-items:center;gap:14px;width:25%;padding-bottom:8px}
+.rating .faces{display:flex}
+.faces img{width:34px;height:34px;margin-left:-10px;border:2px solid var(--ink);border-radius:50%;object-fit:cover}
+.score{display:flex;align-items:center;gap:2px;font:500 18px/1.3 var(--sans)}
+.score s{text-decoration:none;color:#ffffff99}
+.bars{display:flex;gap:3px;margin-left:8px}
+.bars i{width:8px;height:8px;background:var(--fire)}
+.wordmark{animation:naik 1.2s var(--out4) both}
+@keyframes naik{from{opacity:0;transform:translateY(25%)}to{opacity:1;transform:none}}
+
+/* deretan klien */
+.strip{position:relative;overflow:hidden;padding:34px 0;border-bottom:1px solid var(--hair);background:var(--paper)}
+.strip-run{display:flex;width:max-content;animation:geser 40s linear infinite}
+.strip-run div{display:flex;flex:none;align-items:center;gap:10px;padding-right:96px;font:700 18px/1 var(--sans);letter-spacing:-.72px;white-space:nowrap}
+.strip-run svg{width:24px;height:24px;flex:none}
+@keyframes geser{to{transform:translateX(-50%)}}
+
+/* blok umum */
+.blk{position:relative;padding:var(--sec) var(--gx);background:var(--paper);color:var(--ink)}
+.blk.dark{background:var(--ink);color:#fff}
+.blk.white{background:#fff}
+.cols{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.hd{font:500 var(--f-xl)/.95 var(--sans);letter-spacing:-2.66px;text-transform:uppercase;color:var(--ink)}
+.hd span{color:var(--mid)}
+.dark .hd{color:#fff}
+.dark .hd span{color:var(--soft)}
+.lead{grid-column:3/4;padding-right:32px;font:500 16px/1.3 var(--sans);letter-spacing:-.16px;text-transform:uppercase;color:var(--mid)}
+.lead b{font-weight:500;color:var(--ink)}
+.dark .lead{max-width:380px;color:var(--soft)}
+.dark .lead b{color:#fff}
+
+/* tentang */
+.about{min-height:640px}
+.about-side{grid-column:1/2;display:flex;flex-direction:column;justify-content:space-between;padding-right:32px}
+.about-top{display:flex;flex-direction:column;gap:32px}
+.who{display:flex;align-items:center;gap:12px}
+.who img{width:40px;height:40px;object-fit:cover;filter:grayscale(1)}
+.who b{display:block;font:500 15px/1.4 var(--sans);color:var(--ink)}
+.who small{display:block;font:400 11px/1.5 var(--mono);letter-spacing:.22px;text-transform:uppercase;color:var(--mid)}
+.qm{height:20px;font:700 40px/20px var(--sans);color:#c4c4c4}
+.about-quote{max-width:300px;font:400 15px/1.6 var(--sans);color:var(--mid)}
+.about-text{grid-column:3/5;display:flex;flex-direction:column;gap:40px}
+.about-text p{font:500 var(--f-p)/1.2 var(--sans);letter-spacing:-.72px;color:var(--ink)}
+.wd{display:inline-block;position:relative}
+.nums{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:120px;border:1px solid var(--hair);background:#fff}
+.nums>div{display:flex;flex-direction:column;padding:28px 32px 32px;border-right:1px solid var(--hair)}
+.nums-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:56px}
+.nums-top span{display:flex;gap:8px;font:500 12px/1.3 var(--sans);text-transform:uppercase;color:var(--ink)}
+.nums-top em{font:400 12px/1.3 var(--mono);font-style:normal;color:var(--soft)}
+.big{margin-bottom:20px;font:500 56px/1 var(--sans);letter-spacing:-2.52px;color:var(--ink)}
+.nums p{max-width:260px;font:400 14px/1.4 var(--sans);color:var(--mid)}
+
+/* karya */
+.karya{position:relative;background:var(--ink)}
+.karya .blk{padding-bottom:72px}
+.karya .cols{align-items:end}
+.karya-l{grid-column:1/3;display:flex;flex-direction:column;gap:40px}
+.karya .act{grid-column:4/5;display:flex;justify-content:flex-end}
+.pc-wrap{position:sticky;top:0}
+.pc{position:relative;display:block;width:100%;height:calc(100vh / var(--wz,1));min-height:640px;overflow:hidden;background:var(--ink);color:#fff}
+.pc-bg{position:absolute;left:-5%;top:-5%;width:110%;height:110%;object-fit:cover;filter:blur(28px) brightness(.55)}
+.pc-shade{position:absolute;inset:0;background:#00000040}
+.pc-in{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));height:100%;padding:var(--secs) var(--gx)}
+.pc-l{grid-column:1/2;display:flex;flex-direction:column;justify-content:space-between;padding-right:32px}
+.pc-top{display:flex;flex-direction:column;gap:20px}
+.pc-small{font:400 14px/1.3 var(--sans);color:#ffffffb8}
+.pc h3{font:400 var(--f-pc)/1 var(--sans);letter-spacing:-.5px;color:#fff}
+.pc-tags{display:flex;flex-direction:column;gap:4px}
+.pc-tags div{padding-left:20px;font:400 15px/1.5 var(--sans);color:#fff}
+.pc-m{grid-column:2/4;display:flex;justify-content:center;align-items:center;width:100%;height:100%}
+.pc-m img{width:78%;height:100%;max-height:760px;aspect-ratio:3/2;object-fit:cover;box-shadow:0 30px 80px #00000059;transition:transform .9s var(--out4)}
+.pc:hover .pc-m img{transform:scale(1.03)}
+.pc-r{grid-column:4/5;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-end}
+.pc-r-top{display:flex;justify-content:space-between;width:100%}
+.pc-r-top div{font:400 14px/1.3 var(--sans);color:#ffffffb8}
+.pc-r-top div+div{color:#fff}
+
+/* layanan */
+.svc-head{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));row-gap:56px}
+.svc-mid{grid-column:2/4;display:flex;flex-direction:column;gap:56px;padding-right:32px}
+.cardcta{grid-column:4/5;display:flex;flex-direction:column;gap:20px}
+.cardcta h3{font:500 28px/1.1 var(--sans);letter-spacing:-.56px;text-transform:uppercase;color:#fff}
+.cardcta h3 span{color:var(--soft)}
+.cardcta-box{display:flex;gap:16px;padding:0 16px 0 0;border-top:2px solid var(--fire);background:var(--panel)}
+.cardcta-box img{width:96px;height:120px;object-fit:cover;filter:grayscale(1)}
+.cardcta-box>div{display:flex;flex-direction:column;justify-content:space-between;padding:14px 0}
+.nm{font:500 13px/1.4 var(--sans);text-transform:uppercase;color:#fff}
+.rl{font:400 11px/1.5 var(--mono);letter-spacing:.22px;text-transform:uppercase;color:var(--soft)}
+.acc{position:relative;margin:64px 0 0 25%}
+.row{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 0fr;border-top:1px solid #ffffff14;background:var(--panel);transition:grid-template-rows .5s cubic-bezier(.2,.7,.2,1)}
+.row.open{grid-template-rows:auto 1fr}
+.row-h{display:flex;justify-content:space-between;align-items:center;width:100%;padding:30px 32px;text-align:left}
+.row-t{display:flex;gap:14px;font:500 15px/1.4 var(--sans);text-transform:uppercase;color:#fff}
+.row-t em{font:400 15px/1.4 var(--mono);font-style:normal;color:var(--mid)}
+.row-i{font:300 24px/1 var(--sans);color:#fff;transition:transform .4s}
+.row.open .row-i{transform:rotate(45deg)}
+.row-b,.row-in{min-height:0;overflow:hidden}
+.svc{display:grid;grid-template-columns:1fr 2fr 1fr;gap:32px;padding:8px 32px 40px}
+.svc img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.svc-t{display:flex;flex-direction:column;gap:18px}
+.svc-t h4{margin:0 0 6px;font:500 42px/1.2 var(--sans);letter-spacing:-.84px;text-transform:uppercase;color:#fff}
+.svc-t p{font:400 15px/1.6 var(--sans);color:var(--soft)}
+.svc-s{display:flex;flex-direction:column;gap:16px}
+.svc-s ul{display:flex;flex-direction:column;margin:0;padding:0;list-style:none;border-top:1px solid #ffffff1a}
+.svc-s li{padding:12px 0;border-bottom:1px solid #ffffff1a;font:500 15px/1.4 var(--sans);color:#fff}
+
+/* testimoni */
+.t-top{position:relative;display:flex;justify-content:space-between;align-items:center;margin-bottom:72px}
+.t-grid{min-height:340px}
+.t-side{grid-column:1/2;display:flex;flex-direction:column;justify-content:space-between;padding-right:32px}
+.t-side p{max-width:240px;font:400 15px/1.3 var(--sans);color:var(--ink)}
+.ts{position:relative;grid-column:2/5;min-width:0;padding-bottom:72px}
+.ts-mask{position:relative;display:grid;overflow:hidden}
+.ts-s{grid-area:1/1;display:flex;flex-direction:column;gap:32px;transition:transform .5s ease}
+.ts-q{display:flex;gap:20px}
+.ts-mark{font:700 72px/64px var(--sans);color:#c4c4c4}
+.ts-q h3{max-width:900px;font:500 var(--f-q)/1 var(--sans);letter-spacing:-2.24px;color:var(--ink)}
+.ts-s>p{max-width:460px;margin-left:64px;font:400 15px/1.4 var(--sans);color:var(--mid)}
+.ts-p{display:flex;align-items:center;gap:12px;margin-left:64px}
+.ts-p img{width:48px;height:48px;object-fit:cover}
+.ts-sc{font:500 13px/1.5 var(--sans);color:var(--ink)}
+.ts-sc span{color:var(--soft)}
+.ts-btn{position:absolute;bottom:0;right:56px;z-index:2;display:flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid var(--hair);color:var(--ink);transition:background-color .25s}
+.ts-btn+.ts-btn{right:0}
+.ts-btn:hover{background:var(--hair)}
+.ts-btn svg{width:16px;height:16px}
+.metrics{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:120px;padding-top:48px;border-top:1px solid var(--hair)}
+.metrics>div,.cs-stats>div{display:flex;flex-direction:column;gap:14px;padding-right:32px}
+.mv{font:500 var(--f-mv)/1 var(--sans);letter-spacing:-4px;color:var(--ink)}
+.ml{display:flex;align-items:center;gap:8px;font:400 12px/1.5 var(--mono);letter-spacing:.24px;text-transform:uppercase;color:var(--mid)}
+.ml i{width:6px;height:6px;background:var(--fire)}
+.metrics p{max-width:300px;font:400 14px/1.4 var(--sans);color:var(--ink)}
+
+/* studi kasus */
+.cs-head{row-gap:56px}
+.cs-meta{grid-column:4/5;display:flex;flex-direction:column}
+.cs-meta div{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid #ffffff1a}
+.cs-meta b{font:500 12px/1.3 var(--sans);text-align:right;text-transform:uppercase;color:#fff}
+.cs-meta .cta{margin-top:24px}
+.cs-meta div.last{display:block;padding:0;border:0}
+.cs-body{position:relative;margin:72px 0 0 25%}
+.cs-pic{position:relative}
+.cs-pic img{display:block;width:100%;aspect-ratio:2;object-fit:cover}
+.cs-logo{position:absolute;left:24px;top:22px;display:flex;align-items:center;gap:8px;font:600 22px/1 var(--sans);letter-spacing:-.5px;color:#fff}
+.cs-logo span{font-size:20px}
+.cs-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:48px 0 56px;border-bottom:1px solid #ffffff1a}
+.cs-stats>div{padding:0 32px 0 24px}
+.cs-stats .mv{font-size:56px;letter-spacing:-2.52px;color:#fff}
+.cs-stats .ml{color:var(--mid)}
+.cs-stats p{max-width:260px;font:400 14px/1.4 var(--sans);color:var(--soft)}
+.cs-quote{display:grid;grid-template-columns:2fr 1fr;gap:32px;align-items:start;padding-top:40px}
+.cs-quote h3{font:500 28px/1.2 var(--sans);letter-spacing:-.56px;color:var(--soft)}
+.cs-quote h3 b{font-weight:500;color:#fff}
+.cs-who{display:flex;align-items:center;gap:12px}
+.cs-who img{width:40px;height:40px;object-fit:cover}
+
+/* tanya jawab */
+.faq{align-items:start}
+.faq-l{grid-column:1/3;display:flex;flex-direction:column;gap:40px;padding-right:32px}
+.faq-l .lead{grid-column:auto;max-width:340px}
+.faq-list{grid-column:3/5;border-top:2px solid var(--fire)}
+.faq .row{border-top:0;border-bottom:1px solid var(--hair);background:none}
+.faq .row-h{padding:22px 24px}
+.faq .row-t,.faq .row-i{color:var(--ink)}
+.faq .row-in p{max-width:760px;padding:0 24px 26px 52px;font:400 16px/1.6 var(--sans);color:var(--mid)}
+
+/* jurnal */
+.jr{padding-bottom:0}
+.jr-lab{grid-column:1/2;align-self:start}
+.jr-hd{grid-column:2/3}
+.jr .cols{align-items:end;row-gap:0}
+.jr .act{grid-column:4/5;display:flex;justify-content:flex-end}
+.jr-list{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:64px;border-top:1px solid var(--hair);border-left:1px solid var(--hair)}
+.jr-list>div{min-width:0}
+.jc{display:flex;flex-direction:column;height:100%;border-right:1px solid var(--hair);background:#fff;color:var(--ink)}
+.jc-top{display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
+.jc-top span{font:400 15px/1.3 var(--sans)}
+.jc-pic{overflow:hidden}
+.jc-pic img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s var(--out4)}
+.jc:hover .jc-pic img{transform:scale(1.04)}
+.jc:hover .arrow{transform:rotate(45deg)}
+.jc-b{display:flex;flex-direction:column;flex-grow:1;gap:12px;padding:20px 20px 32px}
+.jc-cat{display:flex;align-items:center;gap:8px;font:400 12px/1.5 var(--mono);letter-spacing:.24px;text-transform:uppercase;color:var(--mid)}
+.jc-cat i{width:6px;height:6px;background:var(--fire)}
+.jc h3{font:500 18px/1.3 var(--sans);letter-spacing:-.19px;color:var(--ink)}
+.jc p{margin:0 0 12px;font:400 15px/1.6 var(--sans);color:var(--mid)}
+.jc .cta{margin-top:auto}
+
+/* kontak */
+.kontak{padding-bottom:96px}
+.k-grid{row-gap:56px}
+.k-side{grid-column:1/2;display:flex;flex-direction:column;gap:56px;padding-right:32px}
+.photo{max-width:330px;background:#fff}
+.photo img{display:block;width:100%;aspect-ratio:1;object-fit:cover;filter:grayscale(1)}
+.photo>div{display:flex;flex-direction:column;gap:14px;padding:16px 18px 18px}
+.photo p{font:500 15px/1.3 var(--sans);text-align:center;color:var(--ink)}
+.photo .mono{font-size:10px;text-align:right;color:var(--mid)}
+.k-info{display:flex;flex-direction:column;gap:10px}
+.k-tel{font:500 var(--f-p)/1.2 var(--sans);letter-spacing:-.72px;color:#fff}
+.k-mail{font:500 18px/1.3 var(--sans);color:#fff}
+.k-note{max-width:240px;font:400 10px/1.5 var(--mono);letter-spacing:.2px;text-transform:uppercase;color:var(--soft)}
+.k-logo{font:600 20px/1 var(--sans);letter-spacing:-1px}
+.k-main{grid-column:3/5;display:flex;flex-direction:column;gap:40px}
+.k-main .lead{grid-column:auto;max-width:420px}
+.form{display:flex;flex-direction:column;gap:24px;padding-bottom:24px}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.f-f{display:flex;flex-direction:column;gap:8px}
+.f-f label{font:400 11px/1.5 var(--mono);letter-spacing:.22px;text-transform:uppercase;color:var(--soft)}
+.f-f input,.f-f select,.f-f textarea{height:48px;padding:12px 16px;border:1px solid #ffffff14;background:var(--panel);font:400 15px/1.3 var(--sans);color:#fff}
+.f-f textarea{height:140px;min-height:140px;resize:vertical}
+.f-f input::placeholder,.f-f textarea::placeholder{color:#8a8a8a}
+.f-f input:focus,.f-f select:focus,.f-f textarea:focus{outline:0;border-color:var(--fire)}
+.f-end{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-top:8px}
+.send{display:flex;align-items:center;gap:10px;font:500 12px/20px var(--sans);text-transform:uppercase;color:#fff}
+.f-end p{max-width:220px;font:400 13px/1.4 var(--sans);text-align:right;color:var(--soft)}
+.f-end a{color:#fff}
+.f-ok{display:none;padding:24px;background:var(--panel);color:#fff}
+.f-ok p{font:400 16px/1.6 var(--sans);color:#fff}
+
+/* kaki */
+.foot{position:relative;padding:0 var(--gx);background:var(--ink);color:#fff}
+.foot-grid{padding:48px 0 96px;border-top:1px solid #ffffff1a}
+.foot-nav{grid-column:3/4;display:flex;flex-direction:column;gap:6px}
+.foot-nav a{font:500 22px/1.4 var(--sans);letter-spacing:-.3px;color:#fff;transition:color .2s}
+.foot-nav a:hover{color:var(--fire)}
+.foot-visit{grid-column:4/5;display:flex;flex-direction:column;gap:10px}
+.foot-visit b{font:500 22px/1.3 var(--sans);letter-spacing:-.3px}
+.foot-visit p{font:400 11px/1.5 var(--mono);letter-spacing:.22px;text-transform:uppercase;color:var(--soft)}
+.foot-bot{position:relative;display:grid;grid-template-columns:2fr 1fr 1fr;align-items:center;padding:28px 0 32px;border-top:1px solid #ffffff1a}
+.foot-bot .lg{display:flex;gap:32px}
+.foot-bot .lg a{text-decoration:underline}
+.foot-bot a,.foot-bot>span{font:400 11px/1.5 var(--mono);letter-spacing:.22px;text-transform:uppercase;color:var(--soft)}
+.credit{display:flex;justify-content:flex-end;align-items:center;gap:10px}
+.credit img{width:32px;height:32px;border-radius:50%;object-fit:cover}
+.credit b{display:block;font:500 13px/1.4 var(--sans)}
+
+/* gerak muncul */
+.js [data-rv]{opacity:0;transform:translateY(24px)}
+.js [data-rv].in{opacity:1;transform:none;transition:opacity .9s var(--out4),transform .9s var(--out4)}
+
+:focus-visible{outline:2px solid var(--fire);outline-offset:3px}
+
+@media (max-width:991px){
+:root{--gx:32px;--sec:96px;--secs:72px;--f-xl:60px;--f-p:30px;--f-pc:36px;--f-q:44px;--f-mv:44px;--f-mn:56px}
+.ov{padding-top:32px;padding-bottom:32px}
+.ov-grid{grid-template-columns:1fr;align-items:start}
+.ov-me{order:2}.ov-nav{margin-bottom:0}.ov-nav a{line-height:1.1;letter-spacing:-2px}.ov-work{order:3}
+.top{padding-top:32px}
+.hero-list,.rating{width:auto}
+.hero-foot{flex-direction:column;align-items:flex-start;gap:24px}
+.wordmark{font-size:calc(24vw / var(--wz,1))}
+.cols,.svc-head{grid-template-columns:minmax(0,1fr)}
+.about{gap:56px;min-height:auto}
+.about-side{grid-column:auto;gap:40px}.about-text{grid-column:auto}
+.nums{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:80px}
+.karya .cols{gap:32px}.karya-l,.lead,.karya .act,.jr .act{grid-column:auto}.karya .act,.jr .act{justify-content:flex-start}
+.hd{letter-spacing:-2px}
+.pc{height:auto;min-height:calc(100vh / var(--wz,1))}
+.pc-in{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto;gap:24px}
+.pc-l{grid-column:auto;gap:16px}.pc h3{line-height:1.1}.pc-tags div{padding-left:0}
+.pc-m{grid-column:auto}.pc-m img{width:70%;height:auto;max-height:calc(46vh / var(--wz,1))}
+.pc-r{grid-column:auto;flex-direction:row;align-items:center}.pc-r-top{gap:16px;width:auto}
+.svc-mid,.cardcta{grid-column:auto}
+.acc{margin-left:0}
+.svc{grid-template-columns:1fr}.svc-t h4{font-size:32px;line-height:1.1}
+.t-grid{gap:40px;min-height:auto}.t-side{grid-column:auto;gap:24px}.ts{grid-column:auto}
+.ts-q h3{line-height:1.1;letter-spacing:-1.4px}
+.metrics{row-gap:48px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.cs-head{grid-template-columns:1fr}.cs-meta{grid-column:auto}.cs-body{margin-left:0}.cs-quote{grid-template-columns:1fr}
+.faq{gap:56px}.faq-l,.faq-list,.jr-lab,.jr-hd{grid-column:auto}
+.jr-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+.k-grid{grid-template-columns:1fr}.k-side,.k-main{grid-column:auto}
+.foot-grid{gap:40px;grid-template-columns:1fr 1fr}.foot-nav,.foot-visit{grid-column:auto}
+.foot-bot{gap:20px;grid-template-columns:1fr}.credit{justify-content:flex-start}
+.rule{background-size:25% 100%}
+}
+@media (max-width:767px){
+:root{--gx:20px;--sec:80px;--secs:56px;--f-xl:44px;--f-p:24px;--f-pc:28px;--f-q:32px;--f-mv:32px;--f-mn:40px}
+.rule{background-size:50% 100%}
+.ov{padding-top:24px;padding-bottom:24px}
+.ov-nav a{font-size:40px;line-height:46px;letter-spacing:-1.5px}
+.top{grid-template-columns:1fr 1fr}.top-city{display:none}
+.hero-mid{flex-direction:column;gap:32px}
+.nums{grid-template-columns:1fr}.nums>div{border-right:0;border-bottom:1px solid var(--hair)}.nums-top{margin-bottom:32px}
+.hd{letter-spacing:-1.4px}
+.pc{min-height:auto}.pc-in{grid-template-rows:auto}.pc-m img{width:100%}
+.pc-r{flex-direction:column;align-items:flex-start;gap:16px}
+.row-h{padding:24px 20px}.svc{padding:8px 20px 32px}
+.ts-mark{font-size:28px;line-height:44px}.ts-q h3{line-height:1.1;letter-spacing:-1px}
+.ts-s>p,.ts-p{margin-left:0}
+.metrics{grid-template-columns:1fr}
+.cs-pic img{aspect-ratio:4/3}.cs-stats{row-gap:32px;grid-template-columns:1fr}.cs-quote h3{font-size:22px;line-height:1.3}
+.faq .row-h{padding:20px 8px}.faq .row-in p{padding:0 8px 22px}
+.jr-list{grid-template-columns:minmax(0,1fr)}
+.k-tel{font-size:28px}.f-row{grid-template-columns:1fr}.f-end{flex-direction:column;align-items:flex-start}.f-end p{text-align:left}
+.foot-grid{grid-template-columns:1fr}
+}
+@media (max-width:479px){.hero{height:calc(70vh / var(--wz,1))}.pc{min-height:calc(70vh / var(--wz,1))}}
+@media (prefers-reduced-motion:reduce){
+.wordmark,.strip-run{animation:none}
+.js [data-rv]{opacity:1;transform:none}
+*{transition-duration:.01ms!important}
+}
+
+/* tambahan untuk CV Dio */
+img{height:auto}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.sq{flex:none;width:8px;height:8px;background:var(--fire)}
+.strip-run .mono{font-weight:400;letter-spacing:.24px;color:var(--mid)}
+.hero-sum{display:flex;align-items:flex-start;gap:12px;width:25%;padding-bottom:8px}
+.hero-sum .sq{margin-top:8px}.hero-sum b{display:block;font:500 18px/1.3 var(--sans)}
+.xp{grid-column:1/5;margin-top:64px;border-top:2px solid var(--fire)}
+.xp-r{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:32px 0;border-bottom:1px solid var(--hair)}
+.xp-r .mono{color:var(--mid)}
+.xp-r h3{font:500 22px/1.2 var(--sans);letter-spacing:-.3px}
+.xp-r h3+p{margin-top:6px;padding-right:24px;font:400 14px/1.4 var(--sans);color:var(--mid)}
+.xp-r ul{grid-column:3/5;display:flex;flex-direction:column;gap:10px;margin:0;padding:0;list-style:none}
+.xp-r li{position:relative;padding-left:20px;font:400 15px/1.5 var(--sans)}
+.xp-r li:before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;background:#c4c4c4}
+.acts{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:64px;border-bottom:0}
+.acts>div{border-bottom:1px solid var(--hair)}.acts>div:nth-child(3n){border-right:0}
+.acts a:hover{color:var(--fire)}.acts .nums-top span{text-transform:none;font-size:15px}
+.acts .from{margin-bottom:8px;font:400 12px/1.5 var(--mono);text-transform:uppercase;color:var(--mid)}
+.jr .cols .lead{grid-column:3/5}
+.jr.reel .jc-pic img{aspect-ratio:9/16}
+.edit{grid-template-columns:repeat(5,minmax(0,1fr))}
+.edit video,.edit .jc-pic img{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:var(--ink)}
+.edit .jc-pic img{object-fit:contain;background:#000}.edit .dove img{background:#e9e9e9}
+.cs-pic img{background:#fff}.cs-pic.wide img{aspect-ratio:2448/625}
+.cs-note{max-width:680px;padding-top:32px;font:400 15px/1.6 var(--sans);color:var(--soft)}
+.cs2{margin-top:120px}
+.svc img{aspect-ratio:4/5}
+.pc-m img{object-position:50% 40%}
+.hero-bg{object-position:50% 0}
+.hero-shade{background:linear-gradient(180deg,#00000073,#0000001a 22%,#0000001a 60%,#0000008c)}
+.k-tel{font-size:30px;white-space:nowrap}.cs-meta .mono+b{text-transform:none;font-size:13px}
+@media (max-width:1240px){.cs-stats .mv{font-size:40px;letter-spacing:-1.6px}}
+@media (max-width:991px){#accounts .cols{gap:32px}.hero-sum{width:auto}.xp{grid-column:auto;margin-top:40px}.xp-r{grid-template-columns:1fr 2fr;row-gap:20px}.xp-r ul{grid-column:2/3}.acts{grid-template-columns:repeat(2,minmax(0,1fr))}.acts>div:nth-child(3n){border-right:1px solid var(--hair)}.acts>div:nth-child(2n){border-right:0}.jr .cols{gap:32px}.jr .cols .lead{grid-column:auto}.edit{grid-template-columns:repeat(3,minmax(0,1fr))}.svc img{max-width:360px}.cs2{margin-top:80px}}
+@media (max-width:767px){.hero-mid{margin-top:auto;margin-bottom:28px;gap:24px}.hero-shade{background:linear-gradient(180deg,#00000073,#0000001a 20%,#00000033 42%,#00000099 62%,#000000b3)}.pc-m img{aspect-ratio:4/5;max-height:none}.k-tel{font-size:28px}.xp-r{grid-template-columns:minmax(0,1fr);row-gap:12px}.xp-r ul{grid-column:auto;margin-top:8px}.acts{grid-template-columns:minmax(0,1fr)}.acts>div:nth-child(n){border-right:0}.jr-list{grid-template-columns:repeat(2,minmax(0,1fr))}.jc-top,.jc-b{padding-left:12px;padding-right:12px}.jc-top span{font-size:13px}.jc h3{font-size:16px}.jc p{font-size:14px;line-height:1.45}.cs-pic img{aspect-ratio:auto;height:auto}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "url": "https://dioosg.github.io/", "image": "https://dioosg.github.io/og.jpg", "name": "Titis Adiofianto", "alternateName": "Dio", "jobTitle": "Social Media Manager & Head Digital Marketing", "email": "mailto:titis.adiofianto@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Tangerang Selatan", "addressCountry": "ID"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "Bina Nusantara University"}, "sameAs": ["https://www.instagram.com/dioosg/", "https://www.instagram.com/diosmashh/"]}</script>
+</head>
+<body>
+
+<div id="menu" class="ov" aria-hidden="true" role="dialog" aria-label="Menu">
+  <div class="ov-bar"><a href="#top" class="logo" data-tutup>TITIS ADIOFIANTO</a><button type="button" class="ov-x" data-tutup aria-label="Close menu"><span>Close</span><b>×</b></button></div>
+  <div class="ov-grid">
+    <div class="ov-me"><img src="img/dio.webp" alt="Titis Adiofianto" loading="lazy" width="896" height="1120"><div><div class="ov-nm">Titis Adiofianto (Dio)</div><div class="mono">Social media &amp; digital marketing</div></div><div class="soc"><a href="https://www.instagram.com/dioosg/" target="_blank" rel="noopener" aria-label="Instagram">IG</a><a href="https://wa.me/6282210099954" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a><a href="mailto:titis.adiofianto@gmail.com" aria-label="Email">EM</a></div></div>
+    <nav class="ov-nav"><a href="#top" data-tutup><small>01</small>Home</a><a href="#about" data-tutup><small>02</small>About</a><a href="#experience" data-tutup><small>03</small>Experience</a><a href="#work" data-tutup><small>04</small>Work</a><a href="#ads" data-tutup><small>05</small>Meta Ads</a><a href="#contact" data-tutup><small>06</small>Contact</a></nav>
+    <div class="ov-work">
+      <a href="#work" class="ov-card" data-tutup><img src="img/r8.jpg" alt="" loading="lazy" width="355" height="630"><div><h2>@pakarpajak</h2><div class="mono">329K followers</div></div></a>
+      <a href="#ads" class="ov-card" data-tutup><img src="img/ads-webinar.jpg" alt="" loading="lazy" width="1670" height="826"><div><h2>Webinar launch</h2><div class="mono">Rp580M in sales</div></div></a>
+    </div>
+  </div>
+</div>
+
+<section id="top" class="hero">
+  <img class="hero-bg" src="img/hero-dio.webp" alt="Black and white portrait of Titis Adiofianto" fetchpriority="high" width="2400" height="1350">
+  <div class="hero-shade"></div><div class="rule on-dark"></div>
+  <div class="top"><a href="#top" class="logo">TITIS ADIOFIANTO</a><div class="top-city"><b>BSD, Tangerang Selatan</b></div><a href="#menu" class="top-menu" data-buka><i></i><span>Menu</span></a></div>
+  <div class="hero-mid">
+    <div class="hero-say"><p>I grow Instagram accounts <span>and turn the audience into sales with Meta Ads.</span></p><a href="https://wa.me/6282210099954" class="cta lt" target="_blank" rel="noopener"><span class="roll"><b>Chat on WhatsApp</b><span aria-hidden="true">Chat on WhatsApp</span></span><span class="arrow"></span></a></div>
+    <div class="hero-list"><div><b>/01</b><span>Social media</span></div><div><b>/02</b><span>Meta Ads</span></div><div><b>/03</b><span>Brand deals</span></div></div>
+  </div>
+  <div class="hero-foot"><h1 class="wordmark"><span class="vh">Titis Adiofianto, </span>DIO</h1>
+    <div class="hero-sum"><i class="sq"></i><div><b>1.29 million followers</b><div class="mono">Across six accounts</div></div></div></div>
+</section>
+
+<div class="strip" aria-label="Brands I have closed deals with"><div class="strip-run"><div><i class="sq"></i><span class="mono">Brand deals</span></div><div>Prudential</div><div>Garnier Men</div><div>Fasset</div><div>Communal</div><div>Lazada</div><div>OBSBOT</div><div>HF Gold</div><div>Reebok Indonesia</div><div aria-hidden="true"><i class="sq"></i><span class="mono">Brand deals</span></div><div aria-hidden="true">Prudential</div><div aria-hidden="true">Garnier Men</div><div aria-hidden="true">Fasset</div><div aria-hidden="true">Communal</div><div aria-hidden="true">Lazada</div><div aria-hidden="true">OBSBOT</div><div aria-hidden="true">HF Gold</div><div aria-hidden="true">Reebok Indonesia</div></div></div>
+
+<section id="about" class="blk"><div class="rule"></div>
+  <div class="cols about">
+    <div class="about-side"><div class="about-top"><div class="tag" data-rv><i></i><em>01</em><span>About</span></div>
+      <div class="who"><img src="img/dio.webp" alt="" width="896" height="1120"><div><b>Titis Adiofianto, S.Kom, CAT</b><small>Social Media Manager &amp; Head Digital Marketing</small></div></div>
+      <p class="about-quote">Based in BSD, Tangerang Selatan. Also known as Dio.</p></div>
+      <a href="berkas/CV-Titis-Adiofianto.pdf" class="cta" target="_blank"><span class="roll"><b>Open my CV (PDF)</b><span aria-hidden="true">Open my CV (PDF)</span></span><span class="arrow"></span></a></div>
+    <div class="about-text">
+      <p data-baca>Six accounts I built or managed now hold 1.29 million followers.</p>
+      <p data-baca>Two webinar launches passed Rp1 billion in tracked ad sales, and brand deals passed Rp1 billion.</p>
+      <p data-baca>I plan, script, film and edit, and lead the team that produces it.</p></div>
+  </div>
+  <div class="nums"><div data-rv><div class="nums-top"><span><em>01</em>Ad sales</span><div class="dots3"><i></i><i></i><i></i></div></div><div class="big" data-hitung>Rp1.03B</div><p>Sales tracked in Meta Ads.</p></div><div data-rv><div class="nums-top"><span><em>02</em>ROAS</span><div class="dots3"><i></i><i></i><i></i></div></div><div class="big" data-hitung>3.0x</div><p>Average return on ad spend, from Rp342 million spent.</p></div><div data-rv><div class="nums-top"><span><em>03</em>Purchases</span><div class="dots3"><i></i><i></i><i></i></div></div><div class="big" data-hitung>3,852</div><p>Purchases from ads.</p></div><div data-rv><div class="nums-top"><span><em>04</em>Brand deals</span><div class="dots3"><i></i><i></i><i></i></div></div><div class="big" data-hitung>Rp1B+</div><p>Endorsements and brand collaborations closed.</p></div></div>
+</section>
+
+<section id="experience" class="blk white"><div class="rule"></div>
+  <div class="cols"><div class="karya-l"><div class="tag" data-rv><i></i><em>02</em><span>Experience</span></div><h2 class="hd" data-rv><span>Work</span><br>Experience.</h2></div></div>
+  <div class="cols"><div class="xp">
+  <div class="xp-r" data-rv><div class="mono">2024 – Present</div><div><h3>Manager</h3><p>CV. Akademi Marketer Indonesia</p></div><ul><li>Grew @firdiads from zero to 297K followers, with a top reel at 2.7M views.</li><li>Project Leader for the Akademi Marketer x Pakar Pajak webinar launch: Rp700 million in sales in 35 days.</li><li>Oversee daily content for Instagram, TikTok and YouTube, plus brand deals for @firdiads.</li></ul></div>
+  <div class="xp-r" data-rv><div class="mono">2024 – Present</div><div><h3>Manager</h3><p>CV. Akademi Creator Indonesia</p></div><ul><li>Manage @mudacumasekali, 607K followers, up from 517K in June 2025.</li><li>Closed endorsements and brand collaborations worth over Rp1 billion, from rate card and negotiation to invoice and report.</li></ul></div>
+  <div class="xp-r" data-rv><div class="mono">2022 – 2026</div><div><h3>Digital Marketing Executive</h3><p>PT. Godiva Caraka Konsultama</p></div><ul><li>Grew @pakarpajak from near zero in 2022 to 329K followers; three reels reached 3M to 4.5M views.</li><li>Managed the content plan with a script writer and an editor, tracking views, saves and follows for each post.</li><li>Ran Meta Ads and Google Ads for monthly tax clients, tax dispute services, workshops and Tax Academy.</li></ul></div>
+  <div class="xp-r" data-rv><div class="mono">2026</div><div><h3>Meta Ads Specialist</h3><p>PT. Langit Langit Indonesia</p></div><ul><li>Ran Meta Ads for leads and sales for @langitlangit.id and @mahaluspa, and built Mahalu Spa’s brand guidelines and content plan.</li></ul></div>
+  <div class="xp-r" data-rv><div class="mono">2012 – 2016<br>Education</div><div><h3>Bachelor of Computer Science</h3><p>Bina Nusantara University</p></div><ul></ul></div>
+  </div></div>
+</section>
+
+<section id="work" class="karya"><div class="blk"><div class="rule"></div><div class="cols"><div class="karya-l"><div class="tag" data-rv><i></i><em>03</em><span>Selected work</span></div><h2 class="hd" data-rv><span>Accounts</span><br>I grew.</h2></div>
+  <p class="lead" data-rv>Three accounts that started at zero or close to it, <b>each shown with one of its reels.</b></p><div class="act"><a href="#accounts" class="cta"><span class="roll"><b>All six accounts</b><span aria-hidden="true">All six accounts</span></span><span class="arrow"></span></a></div></div></div>
+  <div class="pc-list">
+  <div class="pc-wrap"><a href="https://www.instagram.com/reel/C0yu5fuBU0b/" class="pc" target="_blank" rel="noopener">
+  <img class="pc-bg" src="img/r8.jpg" alt="" loading="lazy" width="355" height="630"><div class="pc-shade"></div><div class="rule on-dark"></div>
+  <div class="pc-in"><div class="pc-l"><div class="pc-top"><div class="pc-small">2022 – 2026</div><h3>Near zero to 329K followers in tax education</h3></div><div class="pc-tags"><div>Top reels: 4.5M, 3M and 3M views</div></div></div>
+  <div class="pc-m"><img src="img/r8.jpg" alt="Reel cover about owning a tax number but not filing" loading="lazy" width="355" height="630"></div>
+  <div class="pc-r"><div class="pc-r-top"><div>Tax education</div><div>@pakarpajak</div></div><div class="cta lt"><span class="roll"><b>Watch the reel</b><span aria-hidden="true">Watch the reel</span></span><span class="arrow"></span></div></div></div></a></div>
+  <div class="pc-wrap"><a href="https://www.instagram.com/reel/DBvzAzUyPDw/" class="pc" target="_blank" rel="noopener">
+  <img class="pc-bg" src="img/r9.jpg" alt="" loading="lazy" width="355" height="630"><div class="pc-shade"></div><div class="rule on-dark"></div>
+  <div class="pc-in"><div class="pc-l"><div class="pc-top"><div class="pc-small">2024 – Present</div><h3>Zero to 297K followers in online business</h3></div><div class="pc-tags"><div>Top reel: 2.7M views</div></div></div>
+  <div class="pc-m"><img src="img/r9.jpg" alt="Reel cover of day 16 of a dropship challenge" loading="lazy" width="355" height="630"></div>
+  <div class="pc-r"><div class="pc-r-top"><div>Business, Meta Ads</div><div>@firdiads</div></div><div class="cta lt"><span class="roll"><b>Watch the reel</b><span aria-hidden="true">Watch the reel</span></span><span class="arrow"></span></div></div></div></a></div>
+  <div class="pc-wrap"><a href="https://www.instagram.com/reel/DhSgzVcBFLh/" class="pc" target="_blank" rel="noopener">
+  <img class="pc-bg" src="img/r1.jpg" alt="" loading="lazy" width="355" height="630"><div class="pc-shade"></div><div class="rule on-dark"></div>
+  <div class="pc-in"><div class="pc-l"><div class="pc-top"><div class="pc-small">Own account</div><h3>Zero to 12.7K followers on my own AI account</h3></div><div class="pc-tags"><div>384K views and 13,400 saves</div><div>15 posts in December 2026</div></div></div>
+  <div class="pc-m"><img src="img/r1.jpg" alt="Reel cover: 30 AI tools by need" loading="lazy" width="355" height="630"></div>
+  <div class="pc-r"><div class="pc-r-top"><div>AI tools</div><div>@dioosg</div></div><div class="cta lt"><span class="roll"><b>Watch the reel</b><span aria-hidden="true">Watch the reel</span></span><span class="arrow"></span></div></div></div></a></div>
+  </div></section>
+
+<section id="accounts" class="blk"><div class="rule"></div><div class="cols"><div class="karya-l"><div class="tag" data-rv><i></i><em>04</em><span>Follower growth</span></div><h2 class="hd" data-rv><span>Six accounts,</span><br>1.29M.</h2></div>
+  <p class="lead" data-rv style="align-self:end">Follower counts checked on Instagram, <b>26 to 29 December 2026.</b></p></div>
+  <div class="nums acts"><div data-rv><div class="nums-top"><span><em>01</em><a href="https://www.instagram.com/mudacumasekali/" target="_blank" rel="noopener">@mudacumasekali</a></span><div class="dots3"><i></i><i></i><i></i></div></div><div class="from">From 517K, June 2025</div><div class="big" data-hitung>607K</div><p>Digital creator, business and finance. I am the account’s manager.</p></div><div data-rv><div class="nums-top"><span><em>02</em><a href="https://www.instagram.com/pakarpajak/" target="_blank" rel="noopener">@pakarpajak</a></span><div class="dots3"><i></i><i></i><i></i></div></div><div class="from">From near 0, 2022</div><div class="big" data-hitung>329K</div><p>Tax education. 267K by November 2025.</p></div><div data-rv><div class="nums-top"><span><em>03</em><a href="https://www.instagram.com/firdiads/" target="_blank" rel="noopener">@firdiads</a></span><div class="dots3"><i></i><i></i><i></i></div></div><div class="from">From 0</div><div class="big" data-hitung>297K</div><p>Online business and Meta Ads. 200K by January 2025.</p></div><div data-rv><div class="nums-top"><span><em>04</em><a href="https://www.instagram.com/iamliliyo/" target="_blank" rel="noopener">@iamliliyo</a></span><div class="dots3"><i></i><i></i><i></i></div></div><div class="from">From 7.6K, August 2026</div><div class="big" data-hitung>29.6K</div><p>Home baking recipes. 4.1M views in 30 days, July to August 2026.</p></div><div data-rv><div class="nums-top"><span><em>05</em><a href="https://www.instagram.com/diosmashh/" target="_blank" rel="noopener">@diosmashh</a></span><div class="dots3"><i></i><i></i><i></i></div></div><div class="from">From 0, own account</div><div class="big" data-hitung>17.8K</div><p>Badminton tips, on camera. 7M views on the top reel.</p></div><div data-rv><div class="nums-top"><span><em>06</em><a href="https://www.instagram.com/dioosg/" target="_blank" rel="noopener">@dioosg</a></span><div class="dots3"><i></i><i></i><i></i></div></div><div class="from">From 0, own account</div><div class="big" data-hitung>12.7K</div><p>AI tools. 3,760 new followers in 30 days.</p></div></div></section>
+
+<section id="ads" class="blk dark"><div class="rule on-dark"></div>
+  <div class="cols cs-head"><div class="tag lt" data-rv><i></i><em>05</em><span>Meta Ads</span></div><div class="svc-mid"><h2 class="hd" data-rv><span>Webinar</span><br>Launches.</h2><p class="lead" data-rv>Yuda Fajrin &amp; Marsha Natika webinar. <b>2,915 participants and Rp107 million on the best day.</b></p></div>
+  <div class="cs-meta"><div><span class="mono dim">Total sales</span><b>Rp580 million</b></div><div><span class="mono dim">Tracked in Meta</span><b>Rp543 million</b></div><div><span class="mono dim">Ad spend</span><b>Rp225 million</b></div><div><span class="mono dim">Campaigns</span><b>49</b></div><div><span class="mono dim">Date</span><b>October 2026</b></div><div class="last"><a href="https://www.instagram.com/p/DgZ4r-0E07L/" class="cta lt" target="_blank" rel="noopener"><span class="roll"><b>See the breakdown</b><span aria-hidden="true">See the breakdown</span></span><span class="arrow"></span></a></div></div></div>
+  <div class="cs-body"><div class="cs-pic" data-rv><img src="img/ads-webinar.jpg" alt="Meta Ads Manager table: 49 campaigns, Rp224,586,908 spent, 2.42 average ROAS, 2,728 purchases" loading="lazy" width="1670" height="826"></div>
+  <div class="cs-stats"><div data-rv><div class="mv" data-hitung>1.98x</div><div class="ml"><i></i>ROAS, top of funnel</div><p>Cold audiences.</p></div><div data-rv><div class="mv" data-hitung>2.35x</div><div class="ml"><i></i>ROAS, middle of funnel</div><p>Engaged viewers.</p></div><div data-rv><div class="mv" data-hitung>7.78x</div><div class="ml"><i></i>ROAS, bottom of funnel</div><p>People who had visited the page or checkout.</p></div></div></div>
+  <div class="cols cs-head cs2"><div></div><div class="svc-mid"><h2 class="hd" data-rv><span>Pakar Pajak</span><br>Webinar.</h2><p class="lead" data-rv>Project Leader. <b>Rp700 million total sales in 35 days.</b></p></div>
+  <div class="cs-meta"><div><span class="mono dim">Total sales</span><b>Rp700 million</b></div><div><span class="mono dim">Tracked in Meta</span><b>Rp486 million</b></div><div><span class="mono dim">Ad spend</span><b>Rp118 million</b></div><div><span class="mono dim">Date</span><b>Dec 2025 – Jan 2026</b></div><div class="last"><a href="https://www.instagram.com/p/DUk39gPk79j/" class="cta lt" target="_blank" rel="noopener"><span class="roll"><b>See the breakdown</b><span aria-hidden="true">See the breakdown</span></span><span class="arrow"></span></a></div></div></div>
+  <div class="cs-body"><div class="cs-pic wide" data-rv><img src="img/ads-pakarpajak.jpg" alt="Meta Ads Manager table: 10 campaigns, Rp117,718,872 spent, 4.13 ROAS, 1,124 purchases" loading="lazy" width="2448" height="625"></div>
+  <div class="cs-stats"><div data-rv><div class="mv" data-hitung>4.13x</div><div class="ml"><i></i>ROAS</div><p>Return on ad spend across the launch.</p></div><div data-rv><div class="mv" data-hitung>1,124</div><div class="ml"><i></i>Purchases</div><p>Tracked in Meta Ads.</p></div><div data-rv><div class="mv" data-hitung>Rp104,732</div><div class="ml"><i></i>Cost per purchase</div><p>Average across the launch.</p></div></div>
+  <p class="cs-note">Winning cold campaigns were scaled out while @pakarpajak viewers and engagers were retargeted.</p></div></section>
+
+<section id="reels" class="blk jr reel"><div class="rule"></div><div class="cols"><div class="karya-l"><div class="tag" data-rv><i></i><em>06</em><span>Reels</span></div><h2 class="hd" data-rv><span>Reels</span><br>That ran.</h2></div><p class="lead" data-rv>From accounts I built or managed. <b>Views as of 26 to 28 December 2026.</b></p></div>
+  <div class="jr-list"><div data-rv><a href="https://www.instagram.com/reel/C0yu5fuBU0b/" class="jc" target="_blank" rel="noopener"><div class="jc-top"><span>Dec 2023</span><div class="dots3"><i></i><i></i><i></i></div></div><div class="jc-pic"><img src="img/r8.jpg" alt="Tax education hook" loading="lazy" width="355" height="630"></div><div class="jc-b"><div class="jc-cat"><i></i>@pakarpajak</div><h3>4.5M views</h3><p>Tax education hook</p><div class="cta"><span class="roll"><b>Watch</b><span aria-hidden="true">Watch</span></span><span class="arrow"></span></div></div></a></div><div data-rv><a href="https://www.instagram.com/reel/DBvzAzUyPDw/" class="jc" target="_blank" rel="noopener"><div class="jc-top"><span>Oct 2024</span><div class="dots3"><i></i><i></i><i></i></div></div><div class="jc-pic"><img src="img/r9.jpg" alt="Challenge series, day 16" loading="lazy" width="355" height="630"></div><div class="jc-b"><div class="jc-cat"><i></i>@firdiads</div><h3>2.7M views</h3><p>Challenge series, day 16</p><div class="cta"><span class="roll"><b>Watch</b><span aria-hidden="true">Watch</span></span><span class="arrow"></span></div></div></a></div><div data-rv><a href="https://www.instagram.com/reel/DhNTbuQo1_Q/" class="jc" target="_blank" rel="noopener"><div class="jc-top"><span>Dec 2026</span><div class="dots3"><i></i><i></i><i></i></div></div><div class="jc-pic"><img src="img/r7.jpg" alt="Payslip tax explainer" loading="lazy" width="355" height="630"></div><div class="jc-b"><div class="jc-cat"><i></i>@pakarpajak</div><h3>867K views</h3><p>Payslip tax explainer</p><div class="cta"><span class="roll"><b>Watch</b><span aria-hidden="true">Watch</span></span><span class="arrow"></span></div></div></a></div><div data-rv><a href="https://www.instagram.com/reel/Dag78Uwh1UN/" class="jc" target="_blank" rel="noopener"><div class="jc-top"><span>Jul 2026</span><div class="dots3"><i></i><i></i><i></i></div></div><div class="jc-pic"><img src="img/r5.jpg" alt="String tension debate" loading="lazy" width="355" height="630"></div><div class="jc-b"><div class="jc-cat"><i></i>@diosmashh</div><h3>246K views</h3><p>String tension debate</p><div class="cta"><span class="roll"><b>Watch</b><span aria-hidden="true">Watch</span></span><span class="arrow"></span></div></div></a></div><div data-rv><a href="https://www.instagram.com/reel/DaejmAQB4z5/" class="jc" target="_blank" rel="noopener"><div class="jc-top"><span>Jul 2026</span><div class="dots3"><i></i><i></i><i></i></div></div><div class="jc-pic"><img src="img/r4.jpg" alt="Doubles rotation tutorial" loading="lazy" width="355" height="630"></div><div class="jc-b"><div class="jc-cat"><i></i>@diosmashh</div><h3>215K views</h3><p>Doubles rotation tutorial</p><div class="cta"><span class="roll"><b>Watch</b><span aria-hidden="true">Watch</span></span><span class="arrow"></span></div></div></a></div><div data-rv><a href="https://www.instagram.com/reel/DhSgzVcBFLh/" class="jc" target="_blank" rel="noopener"><div class="jc-top"><span>Dec 2026</span><div class="dots3"><i></i><i></i><i></i></div></div><div class="jc-pic"><img src="img/r1.jpg" alt="30 AI tools by need" loading="lazy" width="355" height="630"></div><div class="jc-b"><div class="jc-cat"><i></i>@dioosg</div><h3>132K views</h3><p>30 AI tools by need</p><div class="cta"><span class="roll"><b>Watch</b><span aria-hidden="true">Watch</span></span><span class="arrow"></span></div></div></a></div><div data-rv><a href="https://www.instagram.com/reel/DgciIq9hIvJ/" class="jc" target="_blank" rel="noopener"><div class="jc-top"><span>Dec 2026</span><div class="dots3"><i></i><i></i><i></i></div></div><div class="jc-pic"><img src="img/r2.jpg" alt="Paid vs free AI tools" loading="lazy" width="355" height="630"></div><div class="jc-b"><div class="jc-cat"><i></i>@dioosg</div><h3>65K views</h3><p>Paid vs free AI tools</p><div class="cta"><span class="roll"><b>Watch</b><span aria-hidden="true">Watch</span></span><span class="arrow"></span></div></div></a></div><div data-rv><a href="https://www.instagram.com/reel/DgxH2hXh2IQ/" class="jc" target="_blank" rel="noopener"><div class="jc-top"><span>Dec 2026</span><div class="dots3"><i></i><i></i><i></i></div></div><div class="jc-pic"><img src="img/r3.jpg" alt="Consistent-face prompts" loading="lazy" width="355" height="630"></div><div class="jc-b"><div class="jc-cat"><i></i>@dioosg</div><h3>47K views</h3><p>Consistent-face prompts</p><div class="cta"><span class="roll"><b>Watch</b><span aria-hidden="true">Watch</span></span><span class="arrow"></span></div></div></a></div></div></section>
+
+<section id="skills" class="blk dark"><div class="rule on-dark"></div><div class="svc-head"><div class="tag lt" data-rv><i></i><em>07</em><span>Skills</span></div><div class="svc-mid"><h2 class="hd" data-rv><span>What</span><br>I do.</h2><p class="lead" data-rv>From the content plan to the ad account, <b>and the edit in between.</b></p></div>
+  <div class="cardcta"><div class="tag lt" data-rv><i></i><span>Contact</span></div><h3><span>Hiring, or need</span><br>your account<br>to grow?</h3><div class="cardcta-box"><img src="img/dio.webp" alt="" loading="lazy" width="896" height="1120"><div><div><div class="nm">Dio</div><div class="rl">Social media manager</div></div><a href="https://wa.me/6282210099954" class="cta lt" target="_blank" rel="noopener"><span class="roll"><b>Message me</b><span aria-hidden="true">Message me</span></span><span class="arrow"></span></a></div></div></div></div>
+  <div class="acc"><div class="row" data-rv><button type="button" class="row-h" aria-expanded="false"><span class="row-t"><em>01</em>Social media</span><span class="row-i" aria-hidden="true">+</span></button><div class="row-b"><div class="row-in"><div class="svc"><img src="img/r7.jpg" alt="Payslip tax reel cover" loading="lazy" width="355" height="630"><div class="svc-t"><h4>Content and growth</h4><p>I plan the content, write the scripts and track views, saves and follows for each post.</p><p>At @pakarpajak I ran the plan with a script writer and an editor.</p></div><div class="svc-s"><div class="mono dim">Skills</div><ul><li>Content strategy</li><li>Scripting</li><li>Reporting</li></ul></div></div></div></div></div><div class="row" data-rv><button type="button" class="row-h" aria-expanded="false"><span class="row-t"><em>02</em>Ads</span><span class="row-i" aria-hidden="true">+</span></button><div class="row-b"><div class="row-in"><div class="svc"><img src="img/ads-webinar.jpg" alt="Meta Ads Manager campaign table" loading="lazy" width="1670" height="826"><div class="svc-t"><h4>Meta and Google Ads</h4><p>Campaigns split by funnel stage: cold audiences first, then engaged viewers, then people who already visited the page or checkout.</p><p>I have run ads for webinars, tax services, workshops and a spa.</p></div><div class="svc-s"><div class="mono dim">Skills</div><ul><li>Meta Ads (TOF, MOF, BOF)</li><li>Google Ads</li></ul></div></div></div></div></div><div class="row" data-rv><button type="button" class="row-h" aria-expanded="false"><span class="row-t"><em>03</em>Brand deals</span><span class="row-i" aria-hidden="true">+</span></button><div class="row-b"><div class="row-in"><div class="svc"><img src="img/r2.jpg" alt="Paid vs free AI tools reel cover" loading="lazy" width="355" height="630"><div class="svc-t"><h4>Endorsements, end to end</h4><p>I handle each deal myself: rate card, pitch, negotiation, brief, production, invoice and performance report.</p></div><div class="svc-s"><div class="mono dim">Skills</div><ul><li>Rate card and pitch</li><li>Negotiation</li><li>Invoice and report</li></ul></div></div></div></div></div><div class="row" data-rv><button type="button" class="row-h" aria-expanded="false"><span class="row-t"><em>04</em>Production and AI</span><span class="row-i" aria-hidden="true">+</span></button><div class="row-b"><div class="row-in"><div class="svc"><img src="img/design-axe.jpg" alt="Axe Dark Temptation product poster" loading="lazy" width="736" height="986"><div class="svc-t"><h4>Film, edit, design</h4><p>I present and produce my own accounts myself, and use AI tools in the process.</p></div><div class="svc-s"><div class="mono dim">Skills</div><ul><li>Premiere Pro, CapCut</li><li>AI motion, Canva</li><li>Claude, ChatGPT, Gemini</li></ul></div></div></div></div></div></div></section>
+
+<section id="editing" class="blk white jr"><div class="rule"></div><div class="cols"><div class="karya-l"><div class="tag" data-rv><i></i><em>08</em><span>Editing and design</span></div><h2 class="hd" data-rv><span>Edits</span><br>&amp; Posters.</h2></div><p class="lead" data-rv>Three editing samples and two product poster samples. <b>Press play to watch.</b></p></div>
+  <div class="jr-list edit"><div data-rv><div class="jc"><div class="jc-pic"><video src="video/video-1.mp4" poster="img/poster-1.jpg" controls playsinline preload="none" aria-label="Talking-head captions"></video></div><div class="jc-b"><div class="jc-cat"><i></i>Video</div><h3>Talking-head captions</h3><p>Word-by-word captions, punch-in zooms.</p></div></div></div><div data-rv><div class="jc"><div class="jc-pic"><video src="video/video-3.mp4" poster="img/poster-3.jpg" controls playsinline preload="none" aria-label="Archive photo story"></video></div><div class="jc-b"><div class="jc-cat"><i></i>Video</div><h3>Archive photo story</h3><p>Black-and-white collage motion.</p></div></div></div><div data-rv><div class="jc"><div class="jc-pic"><video src="video/video-4.mp4" poster="img/poster-4.jpg" controls playsinline preload="none" aria-label="Kinetic type edit"></video></div><div class="jc-b"><div class="jc-cat"><i></i>Video</div><h3>Kinetic type edit</h3><p>Serif type cut to the voice.</p></div></div></div><div data-rv><div class="jc"><div class="jc-pic dove"><img src="img/design-dove.jpg" alt="Dove Body Love hand cream poster sample" loading="lazy" width="736" height="968"></div><div class="jc-b"><div class="jc-cat"><i></i>Poster sample</div><h3>Dove Body Love</h3><p>Hand cream. Brand name belongs to its owner.</p></div></div></div><div data-rv><div class="jc"><div class="jc-pic"><img src="img/design-axe.jpg" alt="Axe Dark Temptation poster sample" loading="lazy" width="736" height="986"></div><div class="jc-b"><div class="jc-cat"><i></i>Poster sample</div><h3>Axe Dark Temptation</h3><p>Body spray. Brand name belongs to its owner.</p></div></div></div></div></section>
+
+<section id="contact" class="blk dark kontak"><div class="rule on-dark"></div><div class="cols k-grid">
+  <div class="k-side"><div class="photo" data-rv><img src="img/dio.webp" alt="Titis Adiofianto" loading="lazy" style="object-position:50% 15%" width="896" height="1120"><div><p>Titis Adiofianto (Dio)</p><div class="mono" style="text-align:center">Social Media Manager &amp; Head Digital Marketing</div></div></div>
+  <div class="k-info"><div class="mono dim">Contact</div><a href="https://wa.me/6282210099954" class="k-tel" target="_blank" rel="noopener">+62 822 1009 9954</a><a href="mailto:titis.adiofianto@gmail.com" class="k-mail">titis.adiofianto@gmail.com</a></div></div>
+  <div class="k-main"><div class="tag lt" data-rv><i></i><em>09</em><span>Contact</span></div><h2 class="hd" data-rv><span>Let’s</span><br>talk.</h2><p class="lead" data-rv>Fill this in and WhatsApp opens <b>with your message ready to send.</b></p>
+  <form class="form" id="form" novalidate><div class="f-row"><div class="f-f"><label for="nama">Your name</label><input id="nama" name="nama" type="text" maxlength="100" autocomplete="name" required></div><div class="f-f"><label for="usaha">Company or brand</label><input id="usaha" name="usaha" type="text" maxlength="100" autocomplete="organization"></div></div>
+  <div class="f-f"><label for="jenis">What is it about?</label><select id="jenis" name="jenis"><option>A job opportunity</option><option>Social media management</option><option>Meta Ads</option><option>A brand deal</option><option>Something else</option></select></div>
+  <div class="f-f"><label for="pesan">Message</label><textarea id="pesan" name="pesan" maxlength="1500" required></textarea></div>
+  <div class="f-end"><button type="submit" class="send"><span>Open WhatsApp</span><span class="arrow"></span></button><p>Prefer email? <a href="mailto:titis.adiofianto@gmail.com">Write to me here.</a></p></div></form>
+  <div class="f-ok" id="ok" role="status"><p>WhatsApp should be open with your message. Press send there to deliver it. <a id="ulang" href="https://wa.me/6282210099954" target="_blank" rel="noopener" style="text-decoration:underline">Open it again</a></p></div></div></div></section>
+
+<footer class="foot"><div class="rule on-dark"></div><div class="cols foot-grid"><nav class="foot-nav" aria-label="Footer"><div class="mono dim">Navigation</div><a href="#top">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Work</a><a href="#ads">Meta Ads</a><a href="#contact">Contact</a></nav>
+  <div class="foot-visit"><div class="mono dim">Based in</div><b>BSD, Tangerang Selatan</b><div class="soc"><a href="https://www.instagram.com/dioosg/" target="_blank" rel="noopener" aria-label="Instagram">IG</a><a href="https://wa.me/6282210099954" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a><a href="mailto:titis.adiofianto@gmail.com" aria-label="Email">EM</a></div></div></div>
+  <div class="foot-bot"><div class="lg"><a href="#top">Back to top</a></div><span>© 2026 Titis Adiofianto</span><div class="credit"><a href="berkas/CV-Titis-Adiofianto.pdf" target="_blank">CV (PDF)</a></div></div></footer>
+
+<script>
+(function(){
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var $=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var vh=function(){return innerHeight};
+
+/* muncul saat digulir: mulai ketika sisi atas elemen mencapai 92% tinggi layar */
+var rv=$('[data-rv]');
+function cekRv(){var lim=vh()*.92;rv=rv.filter(function(e){if(e.getBoundingClientRect().top<=lim){e.classList.add('in');return false}return true})}
+
+/* hitung naik */
+var hit=$('[data-hitung]').map(function(e){var raw=e.textContent.trim(),m=raw.match(/^(\D*)([\d,]+(?:\.\d+)?)(.*)$/);if(!m)return null;return{e:e,raw:raw,pre:m[1],post:m[3],to:parseFloat(m[2].replace(/,/g,'')),dec:(m[2].split('.')[1]||'').length,on:false}}).filter(Boolean);
+function fmt(h,v){return h.pre+v.toLocaleString('en-US',{minimumFractionDigits:h.dec,maximumFractionDigits:h.dec})+h.post}
+if(!rm)hit.forEach(function(h){h.e.textContent=fmt(h,0)});
+function jalanHit(h){h.on=true;var t0=performance.now();(function f(n){var p=Math.min(1,(n-t0)/1600),v=h.to*(1-Math.pow(1-p,4));h.e.textContent=p<1?fmt(h,v):h.raw;if(p<1)requestAnimationFrame(f)})(t0)}
+function cekHit(){if(rm)return;var lim=vh()*.9;hit.forEach(function(h){if(!h.on&&h.e.getBoundingClientRect().top<=lim)jalanHit(h)})}
+
+/* paragraf dibaca per kata */
+var baca=$('[data-baca]').map(function(p){var t=p.textContent;p.setAttribute('aria-label',t);p.innerHTML='';var ws=t.split(' ').map(function(w,i,a){var s=document.createElement('span');s.className='wd';s.setAttribute('aria-hidden','true');s.textContent=w;p.appendChild(s);if(i<a.length-1)p.appendChild(document.createTextNode(' '));return s});return{p:p,ws:ws,cur:0}});
+function mix(p){var a=[196,196,196],b=[18,18,18];return 'rgb('+a.map(function(x,i){return Math.round(x+(b[i]-x)*p)}).join(',')+')'}
+var lastT=performance.now();
+function sapuBaca(now){var dt=Math.min(.1,(now-lastT)/1000);lastT=now;var busy=false;baca.forEach(function(o){var r=o.p.getBoundingClientRect(),H=vh(),tot=r.height+H*.35,tg=rm?1:Math.max(0,Math.min(1,(H*.85-r.top)/tot));var k=1-Math.exp(-dt/.28);o.cur+=(tg-o.cur)*k;if(Math.abs(tg-o.cur)<.002)o.cur=tg;else busy=true;var n=o.ws.length,T=.3+.05*(n-1),t=o.cur*T;o.ws.forEach(function(w,i){var q=Math.max(0,Math.min(1,(t-.05*i)/.3));w.style.color=mix(q)})});return busy}
+var raf=0;
+function tick(now){raf=0;if(sapuBaca(now))raf=requestAnimationFrame(tick)}
+function gulir(){cekRv();cekHit();if(!raf){lastT=performance.now();raf=requestAnimationFrame(tick)}}
+addEventListener('scroll',gulir,{passive:true});addEventListener('resize',gulir);
+addEventListener('load',function(){gulir()});gulir();
+
+/* menu */
+var ov=document.getElementById('menu');
+function buka(e){if(e)e.preventDefault();ov.classList.add('on');ov.setAttribute('aria-hidden','false');var x=ov.querySelector('.ov-x');if(x)x.focus({preventScroll:true})}
+function tutup(){ov.classList.remove('on');ov.setAttribute('aria-hidden','true')}
+$('[data-buka]').forEach(function(a){a.addEventListener('click',buka)});
+$('[data-tutup]').forEach(function(a){a.addEventListener('click',function(e){if(a.tagName==='BUTTON')e.preventDefault();tutup()})});
+addEventListener('keydown',function(e){if(e.key==='Escape')tutup()});
+
+/* akordeon: tiap baris dibuka sendiri-sendiri */
+$('.row-h').forEach(function(b){b.addEventListener('click',function(){var r=b.parentNode,o=r.classList.toggle('open');b.setAttribute('aria-expanded',o)})});
+
+/* formulir: menyusun pesan lalu membuka WhatsApp */
+var fm=document.getElementById('form');
+fm.addEventListener('submit',function(e){e.preventDefault();if(!fm.checkValidity()){fm.reportValidity();return}
+var v=function(n){return fm.elements[n].value.trim()},t='Hi Dio, I am '+v('nama')+(v('usaha')?' from '+v('usaha'):'')+'.\nAbout: '+v('jenis')+'\n\n'+v('pesan'),u='https://wa.me/6282210099954?text='+encodeURIComponent(t);
+document.getElementById('ulang').href=u;window.open(u,'_blank','noopener');fm.style.display='none';document.getElementById('ok').style.display='block'});
+})();
+</script>
+
+</body>
+</html>
